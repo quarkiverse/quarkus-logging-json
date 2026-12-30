@@ -6,6 +6,7 @@ It supports the following formats: default, [Elastic Common Schema (ECS)](https:
 ## Version to use
 | Quarkus Version | Use version  |
 |-----------------|--------------|
+| 4.x.x           | 4.x.x        |
 | 3.x.x           | 3.x.x        |
 | 2.x.x           | 1.x.x, 2.x.x |
 
@@ -91,14 +92,3 @@ public class FullyCustomizedJsonProvider implements JsonProvider {
 ```
 
 In the above example, the `message` is just written plain, see `MessageJsonProvider` for an example on how to write the message formatted for being written into json.
-
-## Configuration Properties Relocation
-
-In 3.2.0, two configuration properties were renamed to be more consistent with Quarkus configuration.
-
-- Old: `quarkus.log.json.console.enable` → New: `quarkus.log.json.console.enabled`
-- Old: `quarkus.log.json.file.enable` → New: `quarkus.log.json.file.enabled`
-
-A relocation/fallback mechanism has been added so the old properties are still supported
-but we recomment that you switch to the new ones
-(`quarkus update` will do it for you).
